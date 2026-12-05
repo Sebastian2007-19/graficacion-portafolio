@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Laboratorio Virtual 3D</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <div class="marca">
+            <span class="punto"></span>
+            LABORATORIO VIRTUAL 3D
+        </div>
+
+        <div class="subtitulo">
+            INGENIERÍA DE SOFTWARE
+        </div>
+    </header>
+
+    <div class="controles">
+        <button id="btnRecorrido">▶ Recorrido guiado</button>
+        <button id="btnLibre">◎ Exploración libre</button>
+        <button id="btnInicio">⌂ Inicio</button>
+    </div>
+
+    <section class="panel-estacion" id="panelEstacion">
+        <button id="cerrarPanel">×</button>
+        <span class="etiqueta">ESTACIÓN INTERACTIVA</span>
+        <h2 id="nombreEstacion">Bienvenido</h2>
+        <p id="descripcionEstacion">
+            Selecciona una estación para conocer sus componentes.
+        </p>
+        <div id="tecnologias"></div>
+    </section>
+
+    <section class="panel-institucional">
+        <div class="logos">
+            <img src="./assets/tecnm.jpeg"
+                 alt="Logo de la institución">
+            <img src="./assets/isc.jpeg"
+                 alt="Logo de la carrera">
+        </div>
+
+        <div>
+            <strong>FICHA TÉCNICA</strong>
+            <p>Alumno: Emir Sebastián Cach Herrera</p>
+            <p>Asignatura: Graficación</p>
+            <p>Semestre: Tercer semestre</p>
+            <p>Grupo: 3A</p>
+            <p>Carrera: Ing. en Sistemas Computacionales</p>
+            <p>Docente: MTI. Paloma Góngora Sabido</p>
+        </div>
+    </section>
+
+    <div class="instrucciones">
+        RATÓN: Girar cámara | RUEDA: Acercar y alejar |
+        W A S D: Desplazarse | CLIC: Explorar objetos
+    </div>
+
+    <div id="cargando">INICIALIZANDO LABORATORIO 3D...</div>
+
+    <script type="module" src="./main.js"></script>
+
+</body>
+</html>
